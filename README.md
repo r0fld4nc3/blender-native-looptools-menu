@@ -27,6 +27,10 @@ All options stay adjustable afterwards in the **Redo panel**:
 1. Download the latest `.zip` from [Releases](https://github.com/r0fld4nc3/blender-native-looptools-menu/releases).
 2. In Blender, drag and drop the `.zip` into the window, or go to **Edit > Preferences > Get Extensions > ⌄ > Install from Disk...**
 
+### Remote Extension
+
+* Follow the installation instructions [from the addons repository](https://github.com/r0fld4nc3/blender-addons-repo)
+
 ### Blender Extensions
 
 Coming soon to [Blender Extensions](https://extensions.blender.org/).
