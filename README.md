@@ -1,4 +1,4 @@
-# LoopTools (Native)
+# LoopTools Menu (Native)
 
 Brings back the **LoopTools** right-click menu for Blender's native, built-in LoopTools operators.
 

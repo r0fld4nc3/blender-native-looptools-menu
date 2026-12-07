@@ -2,7 +2,7 @@ schema_version = "1.0.0"
 
 id = "native_looptools_menu"
 version = "1.0.0"
-name = "LoopTools (Native)"
+name = "LoopTools Menu (Native)"
 tagline = "LoopTools right-click menu for Blender's native C operators"
 maintainer = "Artur Rosário"
 # Supported types: "add-on", "theme"
