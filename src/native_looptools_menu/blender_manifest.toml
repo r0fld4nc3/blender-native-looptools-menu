@@ -1,0 +1,23 @@
+schema_version = "1.0.0"
+
+id = "native_looptools_menu"
+version = "1.0.0"
+name = "LoopTools (Native)"
+tagline = "LoopTools right-click menu for Blender's native C operators"
+maintainer = "Artur Rosário"
+# Supported types: "add-on", "theme"
+type = "add-on"
+
+website = "https://github.com/r0fld4nc3/blender-native-looptools-menu"
+
+# # Optional: tag list defined by Blender and server, see:
+# # https://docs.blender.org/manual/en/dev/advanced/extensions/tags.html
+tags = ["Mesh"]
+
+blender_version_min = "5.2.0"
+
+# License conforming to https://spdx.org/licenses/ (use "SPDX: prefix)
+license = ["SPDX:GPL-3.0-or-later"]
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "/.git/", "/*.zip"]
